@@ -4,8 +4,8 @@
     "name": "tmwgsicp"
   },
   "metadata": {
-    "description": "Agent skills: WeChat official accounts, creators on 10 platforms, and deploying projects to your own server",
-    "version": "1.1.0"
+    "description": "Agent skills: WeChat official accounts, creators on 10 platforms, listed-company filings, and deploying projects to your own server",
+    "version": "1.2.0"
   },
   "plugins": [
     {
@@ -24,6 +24,15 @@
       "strict": false,
       "skills": [
         "./skills/socialrss"
+      ]
+    },
+    {
+      "name": "investorrss",
+      "description": "上市公司公告追踪：A股、港股、美股、日股、韩股，说出公司名或代码就能订阅，拿到公告正文，保存为 Markdown",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/investorrss"
       ]
     },
     {

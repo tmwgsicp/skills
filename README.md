@@ -2,7 +2,7 @@
 
 # tmwgsicp/skills
 
-### 让你的 AI agent 会追公众号、追博主、会部署上线
+### 让你的 AI agent 会追公众号、追博主、盯公司公告、会部署上线
 
 **装上就能用 | 一句话触发 | Claude Code、Codex、Cursor、Trae、CodeBuddy、通义 Qwen Code、Kimi CLI 通用**
 
@@ -20,6 +20,7 @@
 帮我看看「36氪」这周发了什么，挑 5 篇重点总结
 订阅这个 UP 主 https://space.bilibili.com/946974，把最近的视频文案存下来
 我关注的抖音和小红书博主今天都更新了什么？
+宁德时代这周发了什么公告？挑重要的讲讲
 把这个项目部署到我的服务器 1.2.3.4，配上域名 app.example.com
 ```
 
@@ -31,6 +32,7 @@ agent 会自己去取数据、存成本地 Markdown，再接着帮你总结、�
 |---|---|---|---|
 | [**wechatrss**](skills/wechatrss/SKILL.md) | 微信公众号文章追踪与下载 | 已收录 8000+ 公众号；接口直接给 Markdown 全文含图片；不用登录微信、不用扫码；支持关键词当天热点 | [WeChatRSS](https://wechatrss.waytomaster.com/?utm_source=github&utm_medium=skill&utm_campaign=wechatrss&utm_content=readme) 账号，按月固定价，读多少篇都不另收费 |
 | [**socialrss**](skills/socialrss/SKILL.md) | 十个平台的博主追更 | B站、抖音、快手、小红书、微博、知乎、小宇宙、YouTube、TikTok、X；视频给字幕和转写文案，帖子给正文；粘主页链接就能订阅 | [SocialRSS](https://socialrss.waytomaster.com/?utm_source=github&utm_medium=skill&utm_campaign=socialrss&utm_content=readme) 账号，新注册有体验期，之后按月固定价 |
+| [**investorrss**](skills/investorrss/SKILL.md) | 上市公司公告与投资者关系追踪 | A股、港股、美股、日股、韩股官方披露；任何上市公司都能订阅，名字或代码都行；公告给正文；服务端自动更新，不用装客户端 | [InvestorRSS](https://investorrss.waytomaster.com/?utm_source=github&utm_medium=skill&utm_campaign=investorrss&utm_content=readme) 付费账号，按月固定价 |
 | [**vibe-launch**](skills/vibe-launch/SKILL.md) | 把 AI 写的项目部署到你自己的服务器 | 一条命令接入服务器免密；自动识别项目类型；git 部署、健康检查、回滚；域名 HTTPS 自动配；国内网络体检 | [开源免费](https://github.com/tmwgsicp/vibe-launch?utm_source=github&utm_medium=skill&utm_campaign=vibe-launch&utm_content=readme)，纯本地，无账号 |
 
 > **WeChatRSS 和 SocialRSS 两种用法任选**：自助版在一台常开的电脑上装配套客户端，自动追更你订阅的号和博主；不想装客户端，可开通云托管版，由服务方代为更新（发邮件到 creator@waytomaster.com）。已收录的内容两种用法都能直接读取。
@@ -38,6 +40,8 @@ agent 会自己去取数据、存成本地 Markdown，再接着帮你总结、�
 ## 典型用法
 
 **内容研究**：每天早上让 agent 拉一遍你订阅的公众号和博主，生成一份"今天值得看的 10 条"。
+
+**财报季**：持仓公司的年报、季报一出就拿到，让 agent 提炼关键数字和变化。
 
 **竞品观察**：同时盯住竞品的公众号、抖音、小红书账号，按周对比他们的选题和发布节奏。
 
@@ -55,6 +59,7 @@ agent 会自己去取数据、存成本地 Markdown，再接着帮你总结、�
 /plugin marketplace add tmwgsicp/skills
 /plugin install wechatrss@tmwgsicp-skills
 /plugin install socialrss@tmwgsicp-skills
+/plugin install investorrss@tmwgsicp-skills
 /plugin install vibe-launch@tmwgsicp-skills
 ```
 

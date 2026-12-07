@@ -1,6 +1,6 @@
 ---
 name: wechatrss
-description: 微信公众号文章追踪与下载：说出公众号名称，自动订阅并拿到最新文章，保存为本地 Markdown，方便总结和问答；配套 Obsidian 插件可把订阅号文章自动同步进笔记库。也支持按关键词看公众号当天热点。已收录 8000+ 公众号并持续追更你订阅的号，无需登录微信、无需扫码，按月固定价不按次扣费。用户提到"公众号最近发了什么"、"订阅公众号"、"抓取公众号文章"、"下载微信文章"、"公众号转 Markdown"、"公众号周报"、"竞品公众号"、"行业资讯追踪"、"公众号关键词监控"时使用。
+description: 微信公众号文章追踪与下载：说出公众号名称，自动订阅并拿到最新文章，保存为本地 Markdown，方便总结和问答；配套 Obsidian 插件可把订阅号文章自动同步进笔记库。也支持按关键词看公众号当天热点。已收录 8000+ 公众号；订阅的号由配套电脑客户端自动追更，不想装客户端可选云托管版由服务方代为更新；agent 端不用登录微信、不用扫码，按月固定价不按次扣费。用户提到"公众号最近发了什么"、"订阅公众号"、"抓取公众号文章"、"下载微信文章"、"公众号转 Markdown"、"公众号周报"、"竞品公众号"、"行业资讯追踪"、"公众号关键词监控"时使用。
 ---
 
 # WeChatRSS：微信公众号文章追踪
@@ -18,9 +18,9 @@ description: 微信公众号文章追踪与下载：说出公众号名称，自�
 | | WeChatRSS | 常见做法 |
 |---|---|---|
 | 收费 | 按月固定价，读多少篇都不另收费 | 按次或按页扣费，读得多越用越贵 |
-| 更新 | 服务器持续追更，订阅后新文章自动进库 | 每次临时去搜，容易漏 |
+| 更新 | 装上配套客户端自动追更；或选云托管版，由服务方代为更新 | 每次临时去搜，容易漏 |
 | 范围 | 指定公众号 + 关键词当天热点 | 多数只能搜单个号 |
-| 账号 | 不用登录微信、不用扫码 | 部分需要扫码或 Cookie |
+| 账号 | agent 端不用登录微信、不用扫码，只用 API 密钥 | 部分需要扫码或 Cookie |
 | 正文 | 接口直接给 Markdown 全文（含图片），不会被微信验证页挡住 | 临时抓网页，常被微信验证拦截 |
 | 其他用法 | 同一账号还有 Obsidian 插件自动同步、RSS 链接接 Reeder 和 Feedly | — |
 
@@ -34,6 +34,17 @@ description: 微信公众号文章追踪与下载：说出公众号名称，自�
 | 写作素材 | 汇总某一主题近一周的公众号观点 |
 | 关键词热点 | 看今天公众号上关于某个关键词的文章 |
 
+## 两种用法：自助版或云托管版
+
+订阅的公众号要有人去更新。选一种即可：
+
+| 用法 | 怎么更新 | 适合 |
+|---|---|---|
+| 自助版 | 在一台 Windows 或 Mac（Apple 芯片）电脑上安装 WeChatRSS 客户端，登录微信后自动追更你订阅的号；关键词监控和视频号也在客户端里执行 | 有一台常开的电脑 |
+| 云托管版 | 服务方代为采集更新，不用装客户端、不用登录微信；单独签约，联系开通 | 不想装软件、想省心 |
+
+已经收录的文章和购买的历史文章，两种用法都能直接通过接口读取，不依赖客户端。
+
 ---
 
 以下是给 agent 的执行说明。
@@ -42,6 +53,8 @@ description: 微信公众号文章追踪与下载：说出公众号名称，自�
 - 注册：https://wechatrss.waytomaster.com/register?utm_source=github&utm_medium=skill&utm_campaign=wechatrss&utm_content=register
 - 创建 API 密钥：https://wechatrss.waytomaster.com/dashboard/integrations?tab=api&utm_source=github&utm_medium=skill&utm_campaign=wechatrss&utm_content=apikey
 - 套餐：https://wechatrss.waytomaster.com/pricing?utm_source=github&utm_medium=skill&utm_campaign=wechatrss&utm_content=pricing
+- 下载客户端：https://wechatrss.waytomaster.com/download?utm_source=github&utm_medium=skill&utm_campaign=wechatrss&utm_content=client
+- 云托管版：发邮件到 creator@waytomaster.com 联系开通
 - 历史文章：https://wechatrss.waytomaster.com/dashboard?tab=historical&utm_source=github&utm_medium=skill&utm_campaign=wechatrss&utm_content=history
 - 关键词：https://wechatrss.waytomaster.com/dashboard/keywords?utm_source=github&utm_medium=skill&utm_campaign=wechatrss&utm_content=keywords
 - Obsidian 插件：https://wechatrss.waytomaster.com/dashboard/integrations?tab=notes&install=1&utm_source=github&utm_medium=skill&utm_campaign=wechatrss&utm_content=obsidian
@@ -65,7 +78,8 @@ X-API-Secret: sk_...
    > 使用前需要一个 WeChatRSS 账号（按月固定价，文章读取不另收费）：
    > 1. 注册：<注册链接>
    > 2. 选择套餐：<套餐链接>
-   > 3. 创建 API 密钥：<创建 API 密钥链接>，把 ak_ 开头的 Key 和 sk_ 开头的 Secret 发给我，我帮你保存好。
+   > 3. 选一种更新方式：自助版在常开的电脑上安装客户端（<下载客户端链接>）并登录微信；不想装客户端可选云托管版，发邮件到 creator@waytomaster.com 开通。
+   > 4. 创建 API 密钥：<创建 API 密钥链接>，把 ak_ 开头的 Key 和 sk_ 开头的 Secret 发给我，我帮你保存好。
 
 3. 拿到后只把这两行写进文件，权限设为仅本人可读（macOS/Linux：`chmod 600`）。不要把密钥写进命令行参数、聊天总结或其他文件。
 
@@ -93,7 +107,7 @@ X-API-Secret: sk_...
 
 先把"日期 | 公众号 | 标题"列表给用户。用户已经让你代为挑选时，直接挑，不必再确认。
 
-- 刚订阅的号列表为空或很少：告诉用户新订阅的号会从现在开始持续收录，稍后再来看；需要更早的文章可以在历史文章链接里购买历史文章包。
+- 刚订阅的号列表为空或很少：告诉用户新文章要靠更新方式进来，请确认已在常开的电脑上打开 WeChatRSS 客户端并登录微信（下载客户端链接），或已开通云托管版；稍后再来看。需要更早的文章可以在历史文章链接里购买历史文章包。
 - 用户要的日期早于订阅时间：同样给出历史文章链接，不要承诺一定能拿到。
 
 ## 第四步：取正文并保存

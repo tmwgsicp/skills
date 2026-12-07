@@ -4,7 +4,7 @@
 
 ### 让你的 AI agent 会追公众号、追博主、会部署上线
 
-**装上就能用 | 一句话触发 | Claude Code、Codex、Cursor、OpenClaw、Gemini CLI 通用**
+**装上就能用 | 一句话触发 | Claude Code、Codex、Cursor、Trae、CodeBuddy、通义 Qwen Code、Kimi CLI 通用**
 
 [![GitHub stars](https://img.shields.io/github/stars/tmwgsicp/skills?style=for-the-badge&logo=github)](https://github.com/tmwgsicp/skills/stargazers)
 [![License](https://img.shields.io/badge/License-AGPL%203.0-blue?style=for-the-badge)](LICENSE)
@@ -33,6 +33,8 @@ agent 会自己去取数据、存成本地 Markdown，再接着帮你总结、�
 | [**socialrss**](skills/socialrss/SKILL.md) | 十个平台的博主追更 | B站、抖音、快手、小红书、微博、知乎、小宇宙、YouTube、TikTok、X；视频给字幕和转写文案，帖子给正文；粘主页链接就能订阅 | [SocialRSS](https://socialrss.waytomaster.com/?utm_source=github&utm_medium=skill&utm_campaign=socialrss&utm_content=readme) 账号，新注册有体验期，之后按月固定价 |
 | [**vibe-launch**](skills/vibe-launch/SKILL.md) | 把 AI 写的项目部署到你自己的服务器 | 一条命令接入服务器免密；自动识别项目类型；git 部署、健康检查、回滚；域名 HTTPS 自动配；国内网络体检 | [开源免费](https://github.com/tmwgsicp/vibe-launch?utm_source=github&utm_medium=skill&utm_campaign=vibe-launch&utm_content=readme)，纯本地，无账号 |
 
+> **WeChatRSS 和 SocialRSS 两种用法任选**：自助版在一台常开的电脑上装配套客户端，自动追更你订阅的号和博主；不想装客户端，可开通云托管版，由服务方代为更新（发邮件到 creator@waytomaster.com）。已收录的内容两种用法都能直接读取。
+
 ## 典型用法
 
 **内容研究**：每天早上让 agent 拉一遍你订阅的公众号和博主，生成一份"今天值得看的 10 条"。
@@ -58,12 +60,22 @@ agent 会自己去取数据、存成本地 Markdown，再接着帮你总结、�
 
 按需装，装一个也行。
 
-### Codex、Cursor、OpenClaw、Gemini CLI 等其他 agent
+### 其他 agent（国内外通用）
 
-skill 用的是通用的 `SKILL.md` 格式，不绑定某一家。两种装法任选：
+skill 用的是通用的 `SKILL.md` 格式，不绑定某一家。把 `skills/<名称>/` 整个文件夹复制到你用的 agent 的 skills 目录即可：
 
-- 用通用安装命令：`npx skills add tmwgsicp/skills`，按提示选 skill 和你用的 agent。
-- 手动：把 `skills/<名称>/` 整个文件夹复制到该 agent 的 skills 目录，例如 Codex 是 `~/.codex/skills/`。
+| Agent | 放到这个目录 |
+|---|---|
+| Trae 国内版 | `~/.trae-cn/skills/` |
+| 腾讯 CodeBuddy / WorkBuddy | `~/.codebuddy/skills/` |
+| 通义 Qwen Code | `~/.qwen/skills/` |
+| Kimi CLI | `~/.config/agents/skills/` 或 `~/.kimi/skills/` |
+| Codex | `~/.codex/skills/` |
+| Cursor、OpenClaw、Gemini CLI 等 | 见该工具的 skills 说明 |
+
+Windows 上 `~` 指 `C:\Users\<你的用户名>`。装好后重开 agent，说一句"帮我看看某公众号这周发了什么"试试。
+
+也可以用通用安装命令 `npx skills add tmwgsicp/skills`，按提示选 skill 和你用的 agent。
 
 不支持 skill 的 agent，也可以把 `SKILL.md` 的内容直接贴进对话，效果一样。
 

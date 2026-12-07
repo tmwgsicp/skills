@@ -1,0 +1,21 @@
+{
+  "name": "tmwgsicp-skills",
+  "owner": {
+    "name": "tmwgsicp"
+  },
+  "metadata": {
+    "description": "Agent skills for WeChatRSS and related products",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "wechatrss",
+      "description": "微信公众号文章追踪与下载：说出公众号名称，订阅并拿到最新文章，保存为本地 Markdown",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/wechatrss"
+      ]
+    }
+  ]
+}

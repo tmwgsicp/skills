@@ -1,9 +1,9 @@
 ---
 name: socialrss
 description: 全网博主追更：B站、抖音、快手、小红书、微博、知乎、小宇宙、YouTube、TikTok、X 十个平台的创作者，发一个主页链接就能订阅，拿到新视频和新帖的字幕文案、AI 摘要和正文，保存为本地 Markdown，方便总结、对比和写周报。订阅的博主由配套电脑客户端自动追更，不想装客户端可选云托管版。按月固定价，不按次扣费。用户提到"这个博主最近发了什么"、"订阅 B 站/抖音/小红书/YouTube 博主"、"视频转文字"、"提取视频文案"、"播客文字稿"、"博主内容汇总"、"竞品账号追踪"、"把这些 UP 主的更新整理一下"时使用。
-slug: creator-update-tracker
+slug: socialrss
 displayName: 全网博主追更与视频转文字（SocialRSS）
-version: 1.0.0
+version: 1.0.1
 summary: B站、抖音、小红书等 10 个平台的博主更新和视频文案
 license: AGPL-3.0
 ---

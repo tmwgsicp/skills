@@ -1,9 +1,9 @@
 ---
 name: vibe-launch
 description: 把 AI 写好的项目部署到你自己的服务器：一条命令接入服务器（自动配好 SSH 免密），识别项目类型给出部署命令，git 拉取部署、健康检查、看日志、回滚，顺带配域名和 HTTPS、装 Docker、国内网络体检。完全开源免费，纯本地运行，无账号无后端，目标服务器零安装。用户提到"部署到服务器"、"上线"、"发布到 VPS"、"部署到云服务器"、"配置域名 HTTPS"、"服务器装 Docker"、"项目挂了看日志"、"回滚上一版"、"多台服务器管理"时使用。
-slug: ai-auto-deploy
+slug: vibe-launch
 displayName: AI 自动化部署（vibe-launch）
-version: 1.0.0
+version: 1.0.1
 summary: 把 AI 写的项目自动部署到你的服务器，配好域名和 HTTPS
 license: AGPL-3.0
 ---

@@ -30,10 +30,10 @@ agent 会自己去取数据、存成本地 Markdown，再接着帮你总结、�
 
 | Skill | 一句话 | 亮点 | 费用 |
 |---|---|---|---|
-| [**wechatrss**](skills/wechatrss/SKILL.md) | 微信公众号文章追踪与下载 | 已收录 8000+ 公众号；接口直接给 Markdown 全文含图片；不用登录微信、不用扫码；支持关键词当天热点 | [WeChatRSS](https://wechatrss.waytomaster.com/?utm_source=github&utm_medium=skill&utm_campaign=wechatrss&utm_content=readme) 账号，按月固定价，读多少篇都不另收费 |
-| [**socialrss**](skills/socialrss/SKILL.md) | 十个平台的博主追更 | B站、抖音、快手、小红书、微博、知乎、小宇宙、YouTube、TikTok、X；视频给字幕和转写文案，帖子给正文；粘主页链接就能订阅 | [SocialRSS](https://socialrss.waytomaster.com/?utm_source=github&utm_medium=skill&utm_campaign=socialrss&utm_content=readme) 账号，新注册有体验期，之后按月固定价 |
-| [**investorrss**](skills/investorrss/SKILL.md) | 上市公司公告与投资者关系追踪 | A股、港股、美股、日股、韩股官方披露；任何上市公司都能订阅，名字或代码都行；公告给正文；服务端自动更新，不用装客户端 | [InvestorRSS](https://investorrss.waytomaster.com/?utm_source=github&utm_medium=skill&utm_campaign=investorrss&utm_content=readme) 付费账号，按月固定价 |
-| [**vibe-launch**](skills/vibe-launch/SKILL.md) | 把 AI 写的项目部署到你自己的服务器 | 一条命令接入服务器免密；自动识别项目类型；git 部署、健康检查、回滚；域名 HTTPS 自动配；国内网络体检 | [开源免费](https://github.com/tmwgsicp/vibe-launch?utm_source=github&utm_medium=skill&utm_campaign=vibe-launch&utm_content=readme)，纯本地，无账号 |
+| [**公众号文章追踪与下载（WeChatRSS）**](skills/wechatrss/SKILL.md)<br>`wechatrss` | 微信公众号文章追踪与下载 | 已收录 8000+ 公众号；接口直接给 Markdown 全文含图片；不用登录微信、不用扫码；支持关键词当天热点 | [WeChatRSS](https://wechatrss.waytomaster.com/?utm_source=github&utm_medium=skill&utm_campaign=wechatrss&utm_content=readme) 账号，按月固定价，读多少篇都不另收费 |
+| [**全网博主追更与视频转文字（SocialRSS）**](skills/socialrss/SKILL.md)<br>`socialrss` | 十个平台的博主追更 | B站、抖音、快手、小红书、微博、知乎、小宇宙、YouTube、TikTok、X；视频给字幕和转写文案，帖子给正文；粘主页链接就能订阅 | [SocialRSS](https://socialrss.waytomaster.com/?utm_source=github&utm_medium=skill&utm_campaign=socialrss&utm_content=readme) 账号，新注册有体验期，之后按月固定价 |
+| [**上市公司公告追踪（InvestorRSS）**](skills/investorrss/SKILL.md)<br>`investorrss` | 上市公司公告与投资者关系追踪 | A股、港股、美股、日股、韩股官方披露；任何上市公司都能订阅，名字或代码都行；公告给正文；服务端自动更新，不用装客户端 | [InvestorRSS](https://investorrss.waytomaster.com/?utm_source=github&utm_medium=skill&utm_campaign=investorrss&utm_content=readme) 付费账号，按月固定价 |
+| [**AI 自动化部署（vibe-launch）**](skills/vibe-launch/SKILL.md)<br>`vibe-launch` | 把 AI 写的项目部署到你自己的服务器 | 一条命令接入服务器免密；自动识别项目类型；git 部署、健康检查、回滚；域名 HTTPS 自动配；国内网络体检 | [开源免费](https://github.com/tmwgsicp/vibe-launch?utm_source=github&utm_medium=skill&utm_campaign=vibe-launch&utm_content=readme)，纯本地，无账号 |
 
 > **WeChatRSS 和 SocialRSS 两种用法任选**：自助版在一台常开的电脑上装配套客户端，自动追更你订阅的号和博主；不想装客户端，可开通云托管版，由服务方代为更新（发邮件到 creator@waytomaster.com）。已收录的内容两种用法都能直接读取。
 

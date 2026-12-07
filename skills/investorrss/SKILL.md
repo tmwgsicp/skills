@@ -1,6 +1,11 @@
 ---
 name: investorrss
 description: 上市公司公告与投资者关系追踪：A股（巨潮资讯、深交所互动易、上证e互动）、港股（港交所披露易）、美股（SEC EDGAR）、日股（EDINET、TDnet）、韩股（DART），说出公司名或股票代码就能订阅，之后的定期报告、临时公告、问答回复都会进来，可取全文保存为本地 Markdown，方便总结、对比和写研报笔记。服务端自动更新，不用装客户端。用户提到"这家公司最近发了什么公告"、"订阅某只股票的公告"、"年报/季报出了没有"、"互动易上投资者问了什么"、"港股/美股/日股/韩股公司披露"、"SEC 10-K/8-K"、"把这几家公司的公告整理一下"时使用。
+slug: stock-filing-tracker
+displayName: 上市公司公告追踪（InvestorRSS）
+version: 1.0.0
+summary: A股、港股、美股、日股、韩股的公告，说公司名就能订阅
+license: AGPL-3.0
 ---
 
 # InvestorRSS：上市公司公告，一句话拿到

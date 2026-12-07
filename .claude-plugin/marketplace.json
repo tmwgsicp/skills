@@ -4,8 +4,8 @@
     "name": "tmwgsicp"
   },
   "metadata": {
-    "description": "Agent skills for WeChatRSS and related products",
-    "version": "1.0.0"
+    "description": "Agent skills: WeChat official accounts, creators on 10 platforms, and deploying projects to your own server",
+    "version": "1.1.0"
   },
   "plugins": [
     {
@@ -15,6 +15,24 @@
       "strict": false,
       "skills": [
         "./skills/wechatrss"
+      ]
+    },
+    {
+      "name": "socialrss",
+      "description": "十个平台博主追更：B站、抖音、小红书、YouTube 等，订阅后拿到视频文案和帖子正文，保存为 Markdown",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/socialrss"
+      ]
+    },
+    {
+      "name": "vibe-launch",
+      "description": "把 AI 写的项目部署到你自己的服务器：接入免密、识别项目、git 部署、健康检查、回滚、域名 HTTPS",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/vibe-launch"
       ]
     }
   ]
